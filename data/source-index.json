@@ -1,0 +1,132 @@
+{
+  "name": "child-name-classics-seed",
+  "generated_date": "2026-07-14",
+  "sources": [
+    {
+      "id": "chinese_poetry",
+      "name": "chinese-poetry/chinese-poetry",
+      "url": "https://github.com/chinese-poetry/chinese-poetry",
+      "license": "MIT",
+      "commit": "b8594f81a89752241442f2ce267d6f66f96704ee",
+      "local_path": "sources/chinese-poetry",
+      "collections": [
+        {
+          "id": "shijing",
+          "name": "诗经",
+          "path": "sources/chinese-poetry/诗经/shijing.json",
+          "format": "json",
+          "work_count": 305,
+          "fields": ["title", "chapter", "section", "content"],
+          "naming_value": ["清雅", "自然意象", "端正", "古典出处"]
+        },
+        {
+          "id": "chuci",
+          "name": "楚辞",
+          "path": "sources/chinese-poetry/楚辞/chuci.json",
+          "format": "json",
+          "work_count": 65,
+          "fields": ["title", "section", "author", "content"],
+          "naming_value": ["浪漫", "修德", "香草美人", "山川星辰"]
+        },
+        {
+          "id": "song_ci",
+          "name": "宋词",
+          "path": "sources/chinese-poetry/宋词/ci.song.*.json",
+          "format": "json",
+          "file_count": 23,
+          "work_count": 21053,
+          "fields": ["author", "rhythmic", "paragraphs"],
+          "naming_value": ["婉约", "疏朗", "景物", "情致"]
+        },
+        {
+          "id": "tang_poetry",
+          "name": "全唐诗",
+          "path": "sources/chinese-poetry/全唐诗/poet.tang.*.json",
+          "author_path": "sources/chinese-poetry/全唐诗/authors.tang.json",
+          "format": "json",
+          "file_count": 58,
+          "work_count": 57607,
+          "fields": ["author", "title", "paragraphs", "tags", "id"],
+          "naming_value": ["盛唐气象", "山水", "风物", "志向", "清朗"],
+          "filter_note": "边塞、战争、离乱、悼亡语境需降权或淘汰"
+        },
+        {
+          "id": "yuan_qu",
+          "name": "元曲",
+          "path": "sources/chinese-poetry/元曲/yuanqu.json",
+          "format": "json",
+          "work_count": 11057,
+          "fields": ["dynasty", "author", "title", "paragraphs"],
+          "naming_value": ["曲牌", "民间语感", "景物", "情致"],
+          "filter_note": "戏曲口语、讽刺、怨怼、艳俗语境默认降权"
+        },
+        {
+          "id": "five_dynasties_ci",
+          "name": "五代诗词",
+          "path": "sources/chinese-poetry/五代诗词",
+          "format": "json",
+          "file_count": 14,
+          "work_count": 546,
+          "fields": ["author", "title", "paragraphs"],
+          "naming_value": ["花间词", "南唐词", "婉约", "景物"],
+          "filter_note": "闺怨、离愁、艳情语境默认降权"
+        },
+        {
+          "id": "nalan_xingde",
+          "name": "纳兰性德诗集",
+          "path": "sources/chinese-poetry/纳兰性德/纳兰性德诗集.json",
+          "format": "json",
+          "work_count": 258,
+          "fields": ["author", "title", "para"],
+          "naming_value": ["清词", "水月风雪", "清婉"],
+          "filter_note": "悼亡、伤怀、离别语境默认降权"
+        },
+        {
+          "id": "cao_cao",
+          "name": "曹操诗集",
+          "path": "sources/chinese-poetry/曹操诗集/caocao.json",
+          "format": "json",
+          "work_count": 26,
+          "fields": ["title", "paragraphs"],
+          "naming_value": ["建安风骨", "志向", "古朴", "刚健"],
+          "filter_note": "战争、悲凉、枭雄感过重语境需谨慎"
+        },
+        {
+          "id": "youmengying",
+          "name": "幽梦影",
+          "path": "sources/chinese-poetry/幽梦影/youmengying.json",
+          "format": "json",
+          "item_count": 219,
+          "fields": ["content", "comment"],
+          "naming_value": ["审美", "读书", "闲雅", "寓意补充"],
+          "filter_note": "主要用于寓意解释和审美标签，不优先直接抽字"
+        },
+        {
+          "id": "sishu_wujing",
+          "name": "四书五经",
+          "path": "sources/chinese-poetry/四书五经",
+          "format": "json",
+          "included_files": ["daxue.json", "zhongyong.json", "mengzi.json"],
+          "naming_value": ["德行", "志向", "修身"]
+        },
+        {
+          "id": "mengxue",
+          "name": "蒙学",
+          "path": "sources/chinese-poetry/蒙学",
+          "format": "json",
+          "naming_value": ["韵律", "字义", "典故补充"]
+        },
+        {
+          "id": "baijiaxing",
+          "name": "百家姓",
+          "path": "sources/chinese-poetry/蒙学/baijiaxing.json",
+          "processed_path": "processed/surnames.json",
+          "format": "json",
+          "surname_count": 438,
+          "fields": ["surname", "place"],
+          "naming_value": ["姓氏选择", "复姓识别", "郡望来源", "全名音韵搭配"]
+        }
+      ]
+    }
+  ]
+}

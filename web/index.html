@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>古籍取名</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel controls" aria-label="取名条件">
+        <div class="brand">
+          <div>
+            <p class="eyebrow">诗词 · 百家姓 · 出处</p>
+            <h1>古籍取名</h1>
+          </div>
+          <span class="status" id="dataStatus">载入语料中</span>
+        </div>
+
+        <form id="nameForm" class="form">
+          <label>
+            <span>姓氏</span>
+            <input id="surnameInput" name="surname" list="surnameList" value="李" autocomplete="off" />
+            <datalist id="surnameList"></datalist>
+          </label>
+
+          <label>
+            <span>性别</span>
+            <select id="genderInput" name="gender">
+              <option value="neutral">不限</option>
+              <option value="male">男孩</option>
+              <option value="female">女孩</option>
+            </select>
+          </label>
+
+          <label>
+            <span>风格</span>
+            <select id="schemeInput" name="scheme">
+              <option value="literary">意境文学</option>
+              <option value="classic">典籍</option>
+              <option value="virtue">德行志向</option>
+              <option value="nature">自然意象</option>
+              <option value="soft">清雅温润</option>
+              <option value="wuxing">传统辅助</option>
+            </select>
+          </label>
+
+          <label>
+            <span>出生季节</span>
+            <select id="seasonInput" name="season">
+              <option value="unknown">暂不指定</option>
+              <option value="spring">春</option>
+              <option value="summer">夏</option>
+              <option value="autumn">秋</option>
+              <option value="winter">冬</option>
+            </select>
+          </label>
+
+          <label class="wide">
+            <span>喜欢或避开的字</span>
+            <input id="preferenceInput" name="preference" placeholder="喜欢 清、宁；避开 梓、轩" autocomplete="off" />
+          </label>
+
+          <button type="submit">取名</button>
+        </form>
+
+        <div class="quick-picks" aria-label="快速风格">
+          <button type="button" data-scheme="classic">典籍出处</button>
+          <button type="button" data-scheme="literary">意境文学</button>
+          <button type="button" data-scheme="nature">山水草木</button>
+          <button type="button" data-scheme="virtue">修身志向</button>
+          <button type="button" data-scheme="soft">清雅温润</button>
+          <button type="button" data-scheme="wuxing">时令传统</button>
+        </div>
+      </section>
+
+      <section class="results" aria-live="polite">
+        <div class="results-head">
+          <div>
+            <p class="eyebrow">候选名</p>
+            <h2 id="resultTitle">等待生成</h2>
+          </div>
+          <div class="tools">
+            <button id="shuffleBtn" type="button" class="secondary">再来一批</button>
+            <button id="copyBtn" type="button" class="secondary">复制结果</button>
+          </div>
+        </div>
+        <div id="cards" class="cards"></div>
+      </section>
+
+      <section class="pool" aria-label="候选池">
+        <div class="pool-head">
+          <div>
+            <p class="eyebrow">候选池</p>
+            <h2 id="poolTitle">想保留的名字</h2>
+          </div>
+          <button id="clearPoolBtn" type="button" class="secondary">清空</button>
+        </div>
+        <div id="namePool" class="name-pool"></div>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

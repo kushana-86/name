@@ -1,0 +1,87 @@
+{
+  "version": "1.0",
+  "minimum_recommendation_score": 75,
+  "hard_reject_rules": [
+    "negative_meaning",
+    "bad_homophone_with_surname",
+    "too_obscure_or_hard_to_input",
+    "high_risk_polyphonic_character",
+    "negative_famous_name_collision",
+    "close_family_name_collision",
+    "awkward_full_name_pronunciation",
+    "overly_complex_character_shapes"
+  ],
+  "scoring_weights": {
+    "meaning_and_character": 25,
+    "pronunciation_and_rhythm": 20,
+    "classical_source": 15,
+    "modern_usability": 15,
+    "character_shape_balance": 10,
+    "traditional_culture_match": 10,
+    "family_preference": 5
+  },
+  "preferred_sources": [
+    "诗经",
+    "楚辞",
+    "宋词",
+    "全唐诗",
+    "五代诗词",
+    "纳兰性德诗集",
+    "曹操诗集",
+    "四书五经",
+    "蒙学",
+    "百家姓",
+    "幽梦影"
+  ],
+  "source_priority": {
+    "high": ["诗经", "楚辞", "宋词", "全唐诗", "四书五经"],
+    "medium": ["五代诗词", "纳兰性德诗集", "曹操诗集", "蒙学"],
+    "supporting": ["幽梦影", "百家姓", "元曲"]
+  },
+  "context_filter_keywords": {
+    "reject_or_downrank": ["死", "亡", "殇", "怨", "恨", "泪", "愁", "孤", "苦", "病", "衰", "乱", "战", "杀", "血", "鬼", "坟", "冢", "别离"],
+    "careful_review_sources": ["元曲", "五代诗词", "纳兰性德诗集", "曹操诗集", "全唐诗"]
+  },
+  "surname_policy": {
+    "default_source": "data/processed/surnames.json",
+    "fallback_source": "data/sources/chinese-poetry/蒙学/baijiaxing.json",
+    "selection_mode": "choose_from_baijiaxing",
+    "supports_compound_surnames": true,
+    "requires_full_name_checks": [
+      "pronunciation_with_surname",
+      "homophone_with_surname",
+      "tone_pattern_with_surname",
+      "shape_balance_with_surname",
+      "surname_given_name_semantic_collision"
+    ]
+  },
+  "naming_schemes": [
+    "典籍取名",
+    "德行取名",
+    "志向取名",
+    "自然意象取名",
+    "出生时令取名",
+    "家族辈分取名",
+    "父母寄望取名",
+    "五行补益取名",
+    "姓名音形优化"
+  ],
+  "output_fields": [
+    "姓名",
+    "拼音和声调",
+    "推荐分",
+    "出处原句",
+    "出处信息",
+    "字义解释",
+    "发音分析",
+    "与姓氏搭配说明",
+    "风水/传统文化说明",
+    "注意事项"
+  ],
+  "traditional_culture_policy": {
+    "wuxing": "known_birth_datetime_only",
+    "zodiac": "low_weight_reference",
+    "sancai_wuge": "optional_display_or_low_weight",
+    "principle": "traditional factors cannot override pronunciation, meaning, source context, or modern usability"
+  }
+}
